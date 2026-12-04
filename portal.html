@@ -1,0 +1,1122 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+  <link rel="icon" type="image/png" href="./images/Ativo 8.png">
+  <link rel="stylesheet" href="portal.css">
+</head>
+
+<body>
+
+  <!-- MENU SUPERIOR -->
+
+  <header class="portal-header">
+
+    <div class="header-container">
+
+      <div class="portal-brand">
+
+        <a href="./index.html" class="voltar-home"
+          title="Voltar ao início"
+          aria-label="Voltar ao início">
+
+          <svg width="23" height="23" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+
+            <path d="M3 10L12 3L21 10"/>
+            <path d="M5 9V21H19V9"/>
+            <path d="M9 21V14H15V21"/>
+
+          </svg>
+
+        </a>
+
+        <a href="./index.html" class="portal-logo">
+          <img src="./images/logo.png" alt="Stormex">
+        </a>
+
+        <div class="brand-divider"></div>
+
+        <span class="portal-name">
+          Portal do<br>Colaborador
+        </span>
+
+      </div>
+
+      <!-- NAVEGAÇÃO -->
+
+      <nav class="portal-nav" aria-label="Menu do portal">
+
+        <a href="#inicio" class="nav-active">Início</a>
+        <a href="#missoes">Missões</a>
+        <a href="#conquistas">Conquistas</a>
+        <a href="#solicitacoes">Solicitações</a>
+
+      </nav>
+
+      <!-- NOTIFICAÇÕES E PERFIL -->
+
+      <div class="portal-actions">
+
+        <button id="notice" class="notification"
+          type="button" aria-label="Notificações">
+
+          <svg width="23" height="23" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="1.7"
+            stroke-linecap="round" stroke-linejoin="round">
+
+            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
+            <path d="M10 21h4"/>
+
+          </svg>
+
+        </button>
+
+        <div class="brand-divider"></div>
+
+        <details class="profile-menu">
+
+          <summary class="header-profile">
+
+            <span class="header-avatar">MB</span>
+
+            <div class="header-user">
+              <strong>Marcos Brazelli</strong>
+              <small>Colaborador</small>
+            </div>
+
+            <svg class="profile-arrow" width="16" height="16"
+              viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+
+              <path d="M6 9L12 15L18 9"/>
+
+            </svg>
+
+          </summary>
+
+          <div class="profile-dropdown">
+
+            <a href="#inicio">Meu perfil</a>
+            <a href="#conquistas">Minhas conquistas</a>
+            <a href="#solicitacoes">Minhas solicitações</a>
+            <a href="./index.html">Voltar ao site</a>
+            <a href="./colaborador.html" class="logout-link">
+              Sair do portal
+            </a>
+
+          </div>
+
+        </details>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- PERFIL DO COLABORADOR -->
+
+    <section class="hero" id="inicio">
+
+      <div class="wrap portal-welcome">
+
+        <span>SEU ESPAÇO STORMEX</span>
+
+        <h1>Bem-vindo ao seu portal!</h1>
+
+        <p>
+          Acompanhe sua evolução, suas missões e conquistas.
+        </p>
+
+      </div>
+
+      <div class="profile wrap">
+
+        <div class="profile-info">
+
+          <div class="person">
+
+            <span class="avatar">MB</span>
+
+            <div>
+              <strong>Marcos Brazelli</strong>
+              <small>Técnico de Cibersegurança</small>
+            </div>
+
+          </div>
+
+          <p class="pill">♨ 21 DIAS DE OFENSIVA</p>
+
+          <p>EM RUMO À PRÓXIMA CONQUISTA</p>
+
+          <div class="track">
+            <i style="width:80%"></i>
+          </div>
+
+          <small class="right">2.400 / 3.000</small>
+
+          <p>NÍVEL DO COLABORADOR</p>
+
+          <span class="pill">
+            NÍVEL 3 — PROFISSIONAL STORMEX
+          </span>
+
+          <p>PONTO DIGITAL (HOJE)</p>
+
+          <button id="point" class="pill">
+            Registrar ponto
+          </button>
+
+        </div>
+
+        <img src="./images/cyber.jpeg"
+          alt="Tecnologia Stormex">
+
+      </div>
+
+    </section>
+
+    <!-- CONQUISTAS -->
+
+    <section class="wrap achievements" id="conquistas">
+
+      <h2>♙ CONQUISTAS DESBLOQUEADAS</h2>
+
+      <p class="subtitle">
+        Veja suas medalhas conquistadas pelo seu belo trabalho.
+      </p>
+
+      <div class="achievement-grid">
+
+        <div class="lock">
+          <span>🔒</span>
+        </div>
+
+        <div class="medals">
+
+          <div>♧ <b>IDEIA INOVADORA</b></div>
+
+          <div>♧ <b>TRABALHO EM EQUIPE</b></div>
+
+          <div>☏ <b>COMENTÁRIO POSITIVO DO CLIENTE</b></div>
+
+          <div>◷ <b>PONTUAL</b></div>
+
+          <div>♜ <b>RANKING TOP 03</b></div>
+
+          <div>♙ <b>CIBERSEGURANÇA</b></div>
+
+        </div>
+
+      </div>
+
+      <p class="congrats">
+
+        PARABÉNS! VOCÊ POSSUI 6 / 10 CONQUISTAS!
+
+        <br>
+
+        PROFISSIONAIS COMO VOCÊ ELEVAM O NÍVEL DA NOSSA EMPRESA.
+
+      </p>
+
+    </section>
+
+    <!-- FAIXA DECORATIVA -->
+
+    <div class="stripe" aria-hidden="true">
+
+      <img src="./images/Ativo 8.png" alt="">
+      <img src="./images/Ativo 8.png" alt="">
+      <img src="./images/Ativo 8.png" alt="">
+      <img src="./images/Ativo 8.png" alt="">
+      <img src="./images/Ativo 8.png" alt="">
+      <img src="./images/Ativo 8.png" alt="">
+      <img src="./images/Ativo 8.png" alt="">
+
+    </div>
+
+    <!-- SUAS MISSÕES -->
+
+    <section class="missions" id="missoes">
+
+      <div class="wrap mission-heading">
+
+        <div>
+
+          <h2>◎ SUAS MISSÕES</h2>
+
+          <p class="subtitle">
+            Veja suas tarefas a ser cumpridas e suas pontuações.
+          </p>
+
+        </div>
+
+        <div class="filters">
+
+          <button data-filter="all" class="active">
+            Todas
+          </button>
+
+          <button data-filter="done">
+            Concluídas
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="mission-band">
+
+        <div class="wrap mission-grid">
+
+          <article class="course task">
+
+            <div class="course-photo">
+
+              <h3>CONCLUIR CURSO DE LGPD 2026</h3>
+
+            </div>
+
+            <div class="course-body">
+
+              <small>TREINAMENTO E APRENDIZADO</small>
+
+              <div class="track">
+                <i style="width:65%"></i>
+              </div>
+
+              <small class="right">12 AULAS</small>
+
+              <p>
+                Curso de atualização de conhecimento sobre
+                as leis gerais de proteção de dados.
+              </p>
+
+              <p>Ganhe 200 XP ao concluir essa tarefa.</p>
+
+              <button class="complete">Concluir ✓</button>
+
+            </div>
+
+          </article>
+
+          <div class="task-list">
+
+            <article class="task">
+
+              <h3>CONCLUIR CURSO LGPD</h3>
+
+              <small>TREINAMENTO E APRENDIZADO</small>
+
+              <p>Mensal</p>
+
+              <button class="complete">✓</button>
+
+            </article>
+
+            <article class="task">
+
+              <h3>PESQUISA DE PROGRESSO</h3>
+
+              <small>CULTURA E ENGAJAMENTO</small>
+
+              <p>Diária</p>
+
+              <button class="complete">✓</button>
+
+            </article>
+
+            <article class="task">
+
+              <h3>PONTO ELETRÔNICO (5 DIAS)</h3>
+
+              <small>PRODUTIVIDADE E RH</small>
+
+              <p>Semanal</p>
+
+              <button class="complete">✓</button>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SOLICITAÇÕES E CHAMADOS -->
+
+    <section class="wrap requests" id="solicitacoes">
+
+      <h2>☷ SOLICITAÇÕES E CHAMADOS</h2>
+
+      <p class="subtitle">
+        Acompanhe as solicitações feitas por você!
+      </p>
+
+      <div class="request-list">
+
+        <article>
+
+          <div>
+            <h3>Atestado Médico</h3>
+            <small>Enviado em 24/11/2026</small>
+          </div>
+
+          <span>Em análise</span>
+
+        </article>
+
+        <article>
+
+          <div>
+            <h3>Pedido de Equipamento</h3>
+            <small>Enviado em 22/11/2026</small>
+          </div>
+
+          <span>Aprovado</span>
+
+        </article>
+
+        <article>
+
+          <div>
+            <h3>Ajuste no Ponto</h3>
+            <small>Enviado em 19/11/2026</small>
+          </div>
+
+          <span>Aprovado</span>
+
+        </article>
+
+      </div>
+
+      <button class="history" id="history">
+        Ver histórico dos chamados (+14)
+      </button>
+
+      <p id="history-note" hidden>
+        Histórico completo indisponível nesta demonstração.
+      </p>
+
+    </section>
+
+    <!-- ATALHOS RÁPIDOS -->
+
+    <section class="wrap shortcuts">
+
+      <h2>♧ ATALHOS RÁPIDOS</h2>
+
+      <div class="quick">
+
+        <!-- BENEFÍCIOS -->
+
+        <article class="quick-card">
+
+          <button class="quick-image" type="button"
+            aria-label="Benefícios"
+            aria-expanded="false"
+            aria-controls="painel-beneficios">
+
+            <img src="./images/Component 20.png"
+              alt="Benefícios">
+
+          </button>
+
+          <div class="quick-expand"
+            id="painel-beneficios" inert>
+
+            <div class="quick-clip">
+
+              <div class="quick-panel">
+
+                <button class="close-panel" type="button"
+                  aria-label="Fechar">×</button>
+
+                <h3>♡ Benefícios</h3>
+
+                <div class="benefit-value">
+                  <strong>VT</strong>
+                  <i></i>
+                  <span>R$206,40</span>
+                </div>
+
+                <div class="benefit-value">
+                  <strong>VR</strong>
+                  <i></i>
+                  <span>R$168,70</span>
+                </div>
+
+                <label for="beneficio">BENEFÍCIOS</label>
+
+                <select id="beneficio">
+
+                  <option value="saude">Plano de saúde</option>
+
+                  <option value="transporte">Vale-transporte</option>
+
+                  <option value="refeicao">Vale-refeição</option>
+
+                </select>
+
+                <div class="benefit-info" id="benefit-info">
+
+                  • Plano de saúde<br>
+                  • N° da carteirinha<br>
+                  0000.1234.5678.9
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </article>
+
+        <!-- SOLICITAR EQUIPAMENTOS -->
+
+        <article class="quick-card">
+
+          <button class="quick-image" type="button"
+            aria-label="Solicitar equipamentos"
+            aria-expanded="false"
+            aria-controls="painel-equipamentos">
+
+            <img src="./images/Component 21.png"
+              alt="Solicitar equipamentos">
+
+          </button>
+
+          <div class="quick-expand"
+            id="painel-equipamentos" inert>
+
+            <div class="quick-clip">
+
+              <form class="quick-panel demo-form">
+
+                <button class="close-panel" type="button"
+                  aria-label="Fechar">×</button>
+
+                <h3>▣ Solicitar<br>Equipamentos</h3>
+
+                <label for="equipamento">
+                  TIPO DE EQUIPAMENTO
+                </label>
+
+                <select id="equipamento" required>
+
+                  <option>Notebook</option>
+                  <option>Monitor</option>
+                  <option>Teclado</option>
+                  <option>Mouse</option>
+                  <option>Headset</option>
+
+                </select>
+
+                <label for="nome-equipamento">
+                  NOME DO COLABORADOR
+                </label>
+
+                <input id="nome-equipamento" type="text"
+                  placeholder="Digite aqui..." required>
+
+                <button class="send-btn" type="submit">
+                  ENVIAR
+                </button>
+
+              </form>
+
+            </div>
+
+          </div>
+
+        </article>
+
+        <!-- ENVIAR ATESTADO -->
+
+        <article class="quick-card">
+
+          <button class="quick-image" type="button"
+            aria-label="Enviar atestado"
+            aria-expanded="false"
+            aria-controls="painel-atestado">
+
+            <img src="./images/Component 22.png"
+              alt="Enviar atestado">
+
+          </button>
+
+          <div class="quick-expand"
+            id="painel-atestado" inert>
+
+            <div class="quick-clip">
+
+              <form class="quick-panel demo-form">
+
+                <button class="close-panel" type="button"
+                  aria-label="Fechar">×</button>
+
+                <h3>✚ Enviar<br>Atestado</h3>
+
+                <label for="documento">
+                  TIPO DE DOCUMENTO
+                </label>
+
+                <select id="documento" required>
+
+                  <option>Atestado médico</option>
+                  <option>Declaração</option>
+                  <option>Comprovante</option>
+
+                </select>
+
+                <label class="upload-area" for="arquivo">
+
+                  <svg width="26" height="26"
+                    viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5">
+
+                    <path d="M7 18H6a4 4 0 0 1-1-8 7 7 0 0 1 13-2 5 5 0 0 1 0 10h-1"/>
+                    <path d="M12 20V11M8 15l4-4 4 4"/>
+
+                  </svg>
+
+                  <span id="file-name">
+                    CLIQUE PARA SELECIONAR OU ARRASTE O ARQUIVO
+                  </span>
+
+                  <input type="file" id="arquivo"
+                    accept=".pdf,.jpg,.jpeg,.png" required>
+
+                </label>
+
+                <button class="send-btn" type="submit">
+                  ENVIAR
+                </button>
+
+              </form>
+
+            </div>
+
+          </div>
+
+        </article>
+
+        <!-- ATUALIZAR DADOS -->
+
+        <article class="quick-card">
+
+          <button class="quick-image" type="button"
+            aria-label="Atualizar dados"
+            aria-expanded="false"
+            aria-controls="painel-dados">
+
+            <img src="./images/Component 24.png"
+              alt="Atualizar dados">
+
+          </button>
+
+          <div class="quick-expand" id="painel-dados" inert>
+
+            <div class="quick-clip">
+
+              <form class="quick-panel demo-form">
+
+                <button class="close-panel" type="button"
+                  aria-label="Fechar">×</button>
+
+                <h3>♙ Atualizar<br>Dados</h3>
+
+                <label for="nome-dados">
+                  NOME DO COLABORADOR
+                </label>
+
+                <input id="nome-dados" type="text"
+                  placeholder="Digite aqui..." required>
+
+                <label for="tipo-dados">
+                  DADOS A ATUALIZAR
+                </label>
+
+                <select id="tipo-dados" required>
+
+                  <option>E-mail</option>
+                  <option>Telefone</option>
+                  <option>Endereço</option>
+                  <option>Nome</option>
+
+                </select>
+
+                <input type="text" id="novo-dado"
+                  aria-label="Novo dado"
+                  placeholder="Digite aqui..." required>
+
+                <button class="send-btn" type="submit">
+                  ENVIAR
+                </button>
+
+              </form>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+
+  <footer>
+
+    <div class="wrap footer">
+
+      <div>
+
+        Conheça nossas redes sociais
+
+        <div class="social-icons">
+
+          <a href="https://www.linkedin.com/in/stormex-ti-93191b453/"
+            target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn">
+
+            <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.7">
+
+              <rect x="2" y="2" width="20" height="20" rx="2"/>
+              <circle cx="7" cy="6" r="1" fill="currentColor"/>
+              <path d="M7 10v8M11 18v-8M11 13c0-4 7-4 7 0v5"/>
+
+            </svg>
+
+          </a>
+
+          <a href="https://www.instagram.com/stormex.ti/"
+            target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram">
+
+            <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.7">
+
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4.5"/>
+              <circle cx="18" cy="6" r="1" fill="currentColor"/>
+
+            </svg>
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <div>
+
+        Número para mais informações
+
+        <p>
+
+          <a href="tel:+551234567890">
+            (+55) 12 3456-7890
+          </a>
+
+        </p>
+
+      </div>
+
+    </div>
+
+    <p>
+      2026 Stormex - Todos os direitos reservados |
+      Política de Privacidade
+    </p>
+
+  </footer>
+
+  <!-- JAVASCRIPT -->
+
+  <script>
+
+    /* MENU SUPERIOR */
+
+    const menuLinks = document.querySelectorAll('.portal-nav a');
+
+    function atualizarMenu(hash) {
+
+      menuLinks.forEach(link => {
+
+        const ativo = link.getAttribute('href') === hash;
+
+        link.classList.toggle('nav-active', ativo);
+
+        if (ativo) {
+          link.setAttribute('aria-current', 'location');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+
+      });
+
+    }
+
+    menuLinks.forEach(link => {
+
+      link.addEventListener('click', () => {
+        atualizarMenu(link.getAttribute('href'));
+      });
+
+    });
+
+    atualizarMenu(window.location.hash || '#inicio');
+
+    window.addEventListener('hashchange', () => {
+      atualizarMenu(window.location.hash || '#inicio');
+    });
+
+    /* MENU DO PERFIL */
+
+    const perfilMenu = document.querySelector('.profile-menu');
+
+    document.addEventListener('click', event => {
+
+      if (!perfilMenu.contains(event.target)) {
+        perfilMenu.removeAttribute('open');
+      }
+
+    });
+
+    perfilMenu.querySelectorAll('a').forEach(link => {
+
+      link.addEventListener('click', () => {
+        perfilMenu.removeAttribute('open');
+      });
+
+    });
+
+    document.addEventListener('keydown', event => {
+
+      if (event.key === 'Escape' && perfilMenu.open) {
+        perfilMenu.removeAttribute('open');
+        perfilMenu.querySelector('summary').focus();
+      }
+
+    });
+
+    /* FILTRO DAS MISSÕES */
+
+    let filter = 'all';
+
+    function refresh() {
+
+      document.querySelectorAll('.task').forEach(task => {
+
+        task.hidden =
+          filter === 'done' &&
+          !task.classList.contains('done');
+
+      });
+
+    }
+
+    document.querySelectorAll('.complete').forEach(button => {
+
+      button.onclick = () => {
+
+        const task = button.closest('.task');
+
+        task.classList.toggle('done');
+
+        button.setAttribute(
+          'aria-pressed',
+          task.classList.contains('done')
+        );
+
+        refresh();
+
+      };
+
+    });
+
+    document.querySelectorAll('[data-filter]').forEach(button => {
+
+      button.onclick = () => {
+
+        filter = button.dataset.filter;
+
+        document.querySelectorAll('[data-filter]').forEach(item => {
+
+          item.classList.toggle('active', item === button);
+
+        });
+
+        refresh();
+
+      };
+
+    });
+
+    /* PONTO DIGITAL */
+
+    document.querySelector('#point').onclick = event => {
+
+      event.target.textContent = 'Ponto registrado (demo)';
+      event.target.disabled = true;
+
+    };
+
+    /* NOTIFICAÇÕES */
+
+    document.querySelector('#notice').onclick = () => {
+
+      alert('Nenhuma notificação nova nesta demonstração.');
+
+    };
+
+    /* HISTÓRICO */
+
+    document.querySelector('#history').onclick = () => {
+
+      const note = document.querySelector('#history-note');
+
+      note.hidden = !note.hidden;
+
+    };
+
+    /* ANIMAÇÃO DOS ATALHOS */
+
+    const cards = document.querySelectorAll('.quick-card');
+
+    const mouseDisponivel = window.matchMedia(
+      '(hover: hover) and (pointer: fine)'
+    );
+
+    function fecharCard(card) {
+
+      card.classList.remove('open');
+
+      card.querySelector('.quick-image')
+        .setAttribute('aria-expanded', 'false');
+
+      card.querySelector('.quick-expand').inert = true;
+
+    }
+
+    function abrirCard(card) {
+
+      cards.forEach(item => {
+
+        if (item !== card) fecharCard(item);
+
+      });
+
+      card.classList.add('open');
+
+      card.querySelector('.quick-image')
+        .setAttribute('aria-expanded', 'true');
+
+      card.querySelector('.quick-expand').inert = false;
+
+    }
+
+    cards.forEach(card => {
+
+      const imagem = card.querySelector('.quick-image');
+
+      card.addEventListener('mouseenter', () => {
+
+        if (mouseDisponivel.matches) abrirCard(card);
+
+      });
+
+      card.addEventListener('mouseleave', () => {
+
+        if (
+          mouseDisponivel.matches &&
+          !card.querySelector('.quick-expand')
+            .contains(document.activeElement)
+        ) {
+          fecharCard(card);
+        }
+
+      });
+
+      imagem.addEventListener('click', event => {
+
+        if (!mouseDisponivel.matches || event.detail === 0) {
+
+          if (card.classList.contains('open')) {
+
+            fecharCard(card);
+
+          } else {
+
+            abrirCard(card);
+
+          }
+
+        } else {
+
+          abrirCard(card);
+
+        }
+
+      });
+
+      card.querySelector('.close-panel')
+        .addEventListener('click', () => {
+
+          imagem.focus();
+          fecharCard(card);
+
+        });
+
+      card.addEventListener('keydown', event => {
+
+        if (event.key === 'Escape') {
+
+          imagem.focus();
+          fecharCard(card);
+
+        }
+
+      });
+
+    });
+
+    /* BENEFÍCIOS */
+
+    document.querySelector('#beneficio')
+      .addEventListener('change', event => {
+
+        const beneficios = {
+
+          saude:
+            '• Plano de saúde\n• N° da carteirinha\n0000.1234.5678.9',
+
+          transporte:
+            '• Vale-transporte\n• Saldo: R$206,40',
+
+          refeicao:
+            '• Vale-refeição\n• Saldo: R$168,70'
+
+        };
+
+        document.querySelector('#benefit-info').textContent =
+          beneficios[event.target.value];
+
+      });
+
+    /* ENVIO DE ARQUIVOS */
+
+    const arquivoInput = document.querySelector('#arquivo');
+
+    const fileName = document.querySelector('#file-name');
+
+    const uploadArea = document.querySelector('.upload-area');
+
+    const uploadText =
+      'CLIQUE PARA SELECIONAR OU ARRASTE O ARQUIVO';
+
+    arquivoInput.addEventListener('change', event => {
+
+      const arquivo = event.target.files[0];
+
+      fileName.textContent = arquivo ? arquivo.name : uploadText;
+
+    });
+
+    uploadArea.addEventListener('dragover', event => {
+
+      event.preventDefault();
+
+      uploadArea.classList.add('dragging');
+
+    });
+
+    uploadArea.addEventListener('dragleave', () => {
+
+      uploadArea.classList.remove('dragging');
+
+    });
+
+    uploadArea.addEventListener('drop', event => {
+
+      event.preventDefault();
+
+      uploadArea.classList.remove('dragging');
+
+      const arquivo = event.dataTransfer.files[0];
+
+      if (!arquivo) return;
+
+      if (!/\.(pdf|jpg|jpeg|png)$/i.test(arquivo.name)) {
+
+        alert('Selecione um arquivo PDF, JPG ou PNG.');
+
+        return;
+
+      }
+
+      const transferencia = new DataTransfer();
+
+      transferencia.items.add(arquivo);
+
+      arquivoInput.files = transferencia.files;
+
+      fileName.textContent = arquivo.name;
+
+    });
+
+    /* FORMULÁRIOS */
+
+    document.querySelectorAll('.demo-form').forEach(form => {
+
+      form.addEventListener('submit', event => {
+
+        event.preventDefault();
+
+        alert('Solicitação registrada nesta demonstração.');
+
+        form.reset();
+
+        if (form.contains(arquivoInput)) {
+
+          fileName.textContent = uploadText;
+
+        }
+
+        const card = form.closest('.quick-card');
+
+        card.querySelector('.quick-image').focus();
+
+        fecharCard(card);
+
+      });
+
+    });
+
+  </script>
+
+</body>
+
+</html>
