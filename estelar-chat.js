@@ -37,6 +37,12 @@
           placeholder="Digite sua mensagem..." autocomplete="off" required>
         <button id="estelar-send" type="submit" aria-label="Enviar mensagem">➤</button>
       </form>
+      <a class="estelar-full-link"
+         href="https://stormex-ai.onrender.com"
+         target="_blank"
+         rel="noopener noreferrer">
+        ✦ Acessar Estelar na íntegra ↗
+      </a>
     `;
 
     document.body.append(launcher, panel);

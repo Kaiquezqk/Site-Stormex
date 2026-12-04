@@ -100,3 +100,22 @@
     max-width: none; height: min(520px, calc(100vh - 105px));
   }
 }
+
+
+.estelar-full-link {
+  display: block;
+  padding: 11px 12px;
+  text-align: center;
+  color: #087ac0;
+  background: #fff;
+  border-top: 1px solid #e5edf3;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .2s ease;
+}
+
+.estelar-full-link:hover {
+  background: #f0f8fd;
+  color: #052659;
+}
